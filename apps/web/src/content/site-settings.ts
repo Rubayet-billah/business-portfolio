@@ -3,11 +3,11 @@ import { UPDATED_AT } from './_shared';
 
 export const siteSettings: SiteSettings = {
   id: 'site-settings',
-  siteName: 'Agency',
-  tagline: 'Marketing that delivers.',
+  siteName: 'Guild Brix',
+  tagline: 'Brands, built brick by brick.',
   description:
-    'Agency is a full-service digital marketing studio — SEO, paid media, web design, branding and content that turn traffic into measurable revenue.',
-  email: 'hello@agency.example',
+    'We blend creativity with technical expertise to craft brands and experiences that captivate audiences and communicate your message.',
+  email: 'hello@guildbrix.com',
   phone: '+1 (555) 010-0100',
   address: 'Corporate office: 1 Market Street, Suite 400, Metropolis',
   registeredAddress: 'Registered office: 200 Example Road, Metropolis',

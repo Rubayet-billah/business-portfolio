@@ -1,21 +1,27 @@
-import { HeroSection } from '@/components/sections/HeroSection';
-import { ValuePropSection } from '@/components/sections/ValuePropSection';
-import { ServicesSection } from '@/components/sections/ServicesSection';
-import { CTABanner } from '@/components/sections/CTABanner';
-import { IndustriesSection } from '@/components/sections/IndustriesSection';
-import { SocialProofSection } from '@/components/sections/SocialProofSection';
-import { ProcessAndFAQSection } from '@/components/sections/ProcessAndFAQSection';
+import SmoothScroll from '@/components/guild/site/SmoothScroll';
+import ScrollEffects from '@/components/guild/site/ScrollEffects';
+import SectionD from '@/components/guild/sections/SectionD';
+import SectionServices from '@/components/guild/sections/SectionServices';
+import SectionWork from '@/components/guild/sections/SectionWork';
+import SectionAbout from '@/components/guild/sections/SectionAbout';
+import SectionProcess from '@/components/guild/sections/SectionProcess';
+import SectionTestimonials from '@/components/guild/sections/SectionTestimonials';
+import SectionCta from '@/components/guild/sections/SectionCta';
 
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
-      <ValuePropSection />
-      <ServicesSection />
-      <CTABanner />
-      <IndustriesSection />
-      <SocialProofSection />
-      <ProcessAndFAQSection />
+      <ScrollEffects />
+      <SmoothScroll />
+      <div id="hero">
+        <SectionD />
+      </div>
+      <SectionServices />
+      <SectionWork />
+      <SectionAbout />
+      <SectionProcess />
+      <SectionTestimonials />
+      <SectionCta />
     </>
   );
 }

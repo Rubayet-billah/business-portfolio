@@ -42,7 +42,7 @@ export function Hero({
     >
       <div
         className={cn(
-          'container-page flex flex-col gap-6 py-16 md:py-24',
+          'container-page flex flex-col gap-6 pt-24 pb-16 md:pt-28 md:pb-24',
           align === 'center' ? 'items-center text-center' : 'items-start'
         )}
       >

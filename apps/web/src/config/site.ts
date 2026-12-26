@@ -5,14 +5,14 @@
  * code change.
  */
 export const siteConfig = {
-  name: process.env.NEXT_PUBLIC_SITE_NAME ?? 'Agency',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
-  defaultTitle: 'Agency — Full-Service Digital Marketing',
+  name: process.env.NEXT_PUBLIC_SITE_NAME ?? 'Guild Brix',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guildbrix.com',
+  defaultTitle: 'Guild Brix — We build brands that move people.',
   description:
-    'Agency is a full-service digital marketing studio — SEO, paid media, web design, branding and content that turn traffic into measurable revenue.',
+    'We blend creativity with technical expertise to craft brands and experiences that captivate audiences and communicate your message.',
   locale: 'en_US',
   ogImage: '/opengraph-image',
-  twitterHandle: '@agency',
+  twitterHandle: '@guildbrix',
 } as const;
 
 export type SiteConfig = typeof siteConfig;

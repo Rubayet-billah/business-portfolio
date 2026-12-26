@@ -37,7 +37,7 @@ describe('content seam (fixture transport)', () => {
 
   it('exposes site settings with primary nav', async () => {
     const settings = await getSiteSettings();
-    expect(settings.siteName).toBe('Agency');
+    expect(settings.siteName).toBe('Guild Brix');
     expect(settings.primaryNav.find((n) => n.href === '/services')?.children.length).toBe(10);
   });
 });
